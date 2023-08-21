@@ -9,4 +9,5 @@
 <ul>
 <li><a href="https://www.notion.so/codestates/96e57035a3304db99a7eae25590e7a11?pvs=4"> 팀 노션페이지 </a></li>
 <li><a href="https://docs.google.com/spreadsheets/d/1lBNGCfhYpCCpSXnICFcNwkkMNY1oFmlFS-Hj2fIfGoM/edit?usp=sharing"> 사용자요구사항정의서 </a></li>
+<li><a href="http://43.202.103.193:8080/doby/api"> API Docs </a></li>
 </ul>
